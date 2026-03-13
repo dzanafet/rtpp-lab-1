@@ -17,3 +17,21 @@ nav a {
     text-decoration: none;
     margin-left: 20px;
 }
+
+p {
+    background-color: #f7f8fa;
+    color: rgb(0, 0, 0);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer {
+    background-color: #1a3a5c;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
